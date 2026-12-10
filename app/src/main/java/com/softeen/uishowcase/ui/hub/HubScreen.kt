@@ -23,6 +23,7 @@ import androidx.compose.material.icons.filled.Face
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LocationOn
+import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Place
 import androidx.compose.material.icons.filled.Share
@@ -65,6 +66,7 @@ import com.softeen.uishowcase.ui.theme.MovraAccent
 import com.softeen.uishowcase.ui.theme.ZipraAccent
 import com.softeen.uishowcase.ui.theme.CalmaAccent
 import com.softeen.uishowcase.ui.theme.VipMyCarAccent
+import com.softeen.uishowcase.ui.theme.KivoAccent
 
 @Composable
 fun HubScreen(navController: NavController) {
@@ -83,6 +85,7 @@ fun HubScreen(navController: NavController) {
         Triple(stringResource(R.string.zipra_title),    stringResource(R.string.industry_file_utilities),     ZipraAccent   to (Icons.Default.Share              to AppRoutes.ZIPRA)),
         Triple(stringResource(R.string.calma_title),    stringResource(R.string.industry_wellbeing),          CalmaAccent   to (Icons.Default.Face               to AppRoutes.CALMA)),
         Triple(stringResource(R.string.vipmycar_title), stringResource(R.string.industry_vehicle),            VipMyCarAccent to (Icons.Default.Settings         to AppRoutes.VIPMYCAR)),
+        Triple(stringResource(R.string.kivo_title),     stringResource(R.string.industry_digital_wellbeing),  KivoAccent    to (Icons.Default.Notifications      to AppRoutes.KIVO)),
     )
     Scaffold { innerPadding ->
         LazyColumn(

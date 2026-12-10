@@ -17,6 +17,7 @@
     <string name="industry_file_utilities">Utilitários de arquivos</string>
     <string name="industry_wellbeing">Bem-estar emocional</string>
     <string name="industry_vehicle">Gestão veicular</string>
+    <string name="industry_digital_wellbeing">Bem-estar digital</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portão</string>
@@ -390,5 +391,50 @@
     <string name="vipmycar_record_count">%1$d registros</string>
     <string name="vipmycar_plan">Plano Premium ativo (exemplo)</string>
     <string name="vipmycar_migrated_body">Documentos, lembretes e assinatura da versão anterior</string>
+
+    <!-- Kivo -->
+    <string name="kivo_title">Kivo</string>
+    <string name="kivo_range_today">Hoje</string>
+    <string name="kivo_range_week">Semana</string>
+    <string name="kivo_cat_video">Vídeos curtos</string>
+    <string name="kivo_cat_photos">Fotos</string>
+    <string name="kivo_cat_chat">Bate-papo</string>
+    <string name="kivo_cat_forums">Fóruns</string>
+    <string name="kivo_minutes">%1$d min</string>
+    <string name="kivo_hours">%1$d h</string>
+    <string name="kivo_hours_minutes">%1$d h %2$d min</string>
+    <string name="kivo_of_limit">de %1$s</string>
+    <string name="kivo_used_of">%1$s / %2$s</string>
+    <string name="kivo_rings_description">Uso de hoje: %1$s de %2$s</string>
+    <string name="kivo_week_average">%1$s por dia</string>
+    <string name="kivo_week_within">Dentro do limite em %1$d de %2$d dias</string>
+    <string name="kivo_week_days">Sex,Sáb,Dom,Seg,Ter,Qua</string>
+    <string name="kivo_week_legend">Linha tracejada: seu limite diário (%1$s)</string>
+    <string name="kivo_week_description">Gráfico semanal de uso, média de %1$s por dia</string>
+    <string name="kivo_limit_section">Limite diário</string>
+    <string name="kivo_per_day">por dia</string>
+    <string name="kivo_dial_hint">Arraste o anel para ajustar o limite</string>
+    <string name="kivo_dial_description">Seletor do limite diário: %1$s</string>
+    <string name="kivo_status_left">Restam %1$s hoje</string>
+    <string name="kivo_status_reached">Limite atingido</string>
+    <string name="kivo_status_paused">Pausado até amanhã</string>
+    <string name="kivo_warnings_title">Aviso antecipado</string>
+    <string name="kivo_warnings_body">Avise quando eu chegar a 80% de um limite</string>
+    <string name="kivo_warning_snack">Você está perto do limite de %1$s</string>
+    <string name="kivo_rest_title">Horário de descanso</string>
+    <string name="kivo_rest_body">Silencia as redes sociais à noite</string>
+    <string name="kivo_rest_from">Das %1$s</string>
+    <string name="kivo_rest_to">Até %1$s</string>
+    <string name="kivo_save">Salvar</string>
+    <string name="kivo_cancel">Cancelar</string>
+    <string name="kivo_simulate">Simular %1$d min</string>
+    <string name="kivo_alerts_count">Categorias perto do limite: %1$d</string>
+    <string name="kivo_limit_title">O tempo acabou</string>
+    <string name="kivo_limit_body">Hoje você já usou %1$s em %2$s.</string>
+    <string name="kivo_limit_close">Parar por hoje</string>
+    <string name="kivo_limit_extend">Mais %1$d minutos</string>
+    <string name="kivo_grace_snack">Você ganhou %1$d minutos extras</string>
+    <string name="kivo_paused_snack">%1$s: em pausa até amanhã</string>
+    <string name="kivo_demo_note">Demonstração com dados de exemplo. Não mede nem bloqueia apps reais.</string>
 
 </resources>
