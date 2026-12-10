@@ -16,12 +16,14 @@
     <string name="industry_ride_hailing">Transporte por app</string>
     <string name="industry_file_utilities">Utilidades de archivos</string>
     <string name="industry_wellbeing">Bienestar emocional</string>
+    <string name="industry_vehicle">Gestión vehicular</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portón</string>
     <string name="movra_title">Movra</string>
     <string name="zipra_title">Zipra</string>
     <string name="calma_title">CALMA</string>
+    <string name="vipmycar_title">VIP My Car 2.0</string>
     <string name="portal_welcome">Bienvenido,</string>
     <string name="portal_apt">Apt. 4B · Edificio San Marco</string>
     <string name="portal_status_closed">🔴 Cerrada</string>
@@ -304,5 +306,49 @@
     <string name="calma_help_emergency">Si estás en peligro inmediato, llama ahora al número de emergencias de tu localidad.</string>
     <string name="calma_help_demo_notice">Esto es una demostración. Los siguientes servicios son ejemplos, no líneas reales.</string>
     <string name="calma_close">Cerrar</string>
+
+    <!-- VIP My Car 2.0 Screen -->
+    <string name="vipmycar_concept">Demo conceptual</string>
+    <string name="vipmycar_tab_garage">Garaje</string>
+    <string name="vipmycar_tab_vault">Bóveda</string>
+    <string name="vipmycar_tab_reminders">Recordatorios</string>
+    <string name="vipmycar_bot_name">VIP Bot</string>
+    <string name="vipmycar_saved">Registro guardado</string>
+    <string name="vipmycar_vehicle_name">Mi sedán de ejemplo 2022</string>
+    <string name="vipmycar_vehicle_plate">Placa de ejemplo DEM-000</string>
+    <string name="vipmycar_odometer">%1$,d km</string>
+    <string name="vipmycar_next_service">Próximo servicio</string>
+    <string name="vipmycar_km_left">Faltan %1$,d km</string>
+    <string name="vipmycar_migrated_title">Tus datos siguen aquí</string>
+    <string name="vipmycar_migrated_body">Documentos, recordatorios y suscripción de la versión anterior</string>
+    <string name="vipmycar_recent">Registros recientes</string>
+    <string name="vipmycar_manual_add">Capturar a mano</string>
+    <string name="vipmycar_manual_title">Nuevo registro</string>
+    <string name="vipmycar_field_description">Descripción</string>
+    <string name="vipmycar_field_amount">Importe</string>
+    <string name="vipmycar_save">Guardar</string>
+    <string name="vipmycar_cancel">Cancelar</string>
+    <string name="vipmycar_cat_documents">Documentos</string>
+    <string name="vipmycar_cat_policies">Pólizas</string>
+    <string name="vipmycar_cat_infractions">Infracciones</string>
+    <string name="vipmycar_cat_receipts">Pagos</string>
+    <string name="vipmycar_cat_invoices">Facturas</string>
+    <string name="vipmycar_cat_tickets">Tickets</string>
+    <string name="vipmycar_add_reminder">Nuevo recordatorio</string>
+    <string name="vipmycar_new_reminder_title">Recordatorio del vehículo</string>
+    <string name="vipmycar_bot_intro">Asistente simulado: toca una sugerencia o el micrófono</string>
+    <string name="vipmycar_cmd_fuel">Registra 40 litros de gasolina</string>
+    <string name="vipmycar_cmd_insurance">¿Cuándo vence mi seguro?</string>
+    <string name="vipmycar_cmd_infractions">Muéstrame mis infracciones</string>
+    <string name="vipmycar_fuel_title">Carga de gasolina</string>
+    <string name="vipmycar_fuel_detail">Registrado con VIP Bot</string>
+    <string name="vipmycar_reply_fuel">Listo. Guardé un ticket de %1$s L de gasolina en tu bóveda.</string>
+    <string name="vipmycar_reply_insurance">Tu póliza de ejemplo vence el 18 de marzo de 2027.</string>
+    <string name="vipmycar_reply_infractions">Tienes 1 infracción de ejemplo, ya pagada.</string>
+    <string name="vipmycar_reply_fallback">En esta demo puedo registrar gasolina, revisar tu seguro o mostrar tus infracciones.</string>
+    <string name="vipmycar_listening">Escuchando…</string>
+    <string name="vipmycar_bot_hint">Pregunta o pide algo</string>
+    <string name="vipmycar_send">Enviar</string>
+    <string name="vipmycar_mic">Hablar con VIP Bot</string>
 
 </resources>

@@ -16,12 +16,14 @@
     <string name="industry_ride_hailing">Ride Hailing</string>
     <string name="industry_file_utilities">File Utilities</string>
     <string name="industry_wellbeing">Emotional Wellbeing</string>
+    <string name="industry_vehicle">Vehicle Management</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portal</string>
     <string name="movra_title">Movra</string>
     <string name="zipra_title">Zipra</string>
     <string name="calma_title">CALMA</string>
+    <string name="vipmycar_title">VIP My Car 2.0</string>
     <string name="portal_welcome">Welcome,</string>
     <string name="portal_apt">Apt. 4B · San Marco Building</string>
     <string name="portal_status_closed">🔴 Closed</string>
@@ -304,5 +306,49 @@
     <string name="calma_help_emergency">If you are in immediate danger, call your local emergency number now.</string>
     <string name="calma_help_demo_notice">This is a demo. The services below are samples, not real helplines.</string>
     <string name="calma_close">Close</string>
+
+    <!-- VIP My Car 2.0 Screen -->
+    <string name="vipmycar_concept">Concept demo</string>
+    <string name="vipmycar_tab_garage">Garage</string>
+    <string name="vipmycar_tab_vault">Vault</string>
+    <string name="vipmycar_tab_reminders">Reminders</string>
+    <string name="vipmycar_bot_name">VIP Bot</string>
+    <string name="vipmycar_saved">Record saved</string>
+    <string name="vipmycar_vehicle_name">My demo sedan 2022</string>
+    <string name="vipmycar_vehicle_plate">Sample plate DEM-000</string>
+    <string name="vipmycar_odometer">%1$,d km</string>
+    <string name="vipmycar_next_service">Next service</string>
+    <string name="vipmycar_km_left">%1$,d km to go</string>
+    <string name="vipmycar_migrated_title">Your data came with you</string>
+    <string name="vipmycar_migrated_body">Documents, reminders and subscription kept from the previous version</string>
+    <string name="vipmycar_recent">Recent records</string>
+    <string name="vipmycar_manual_add">Add manually</string>
+    <string name="vipmycar_manual_title">New record</string>
+    <string name="vipmycar_field_description">Description</string>
+    <string name="vipmycar_field_amount">Amount</string>
+    <string name="vipmycar_save">Save</string>
+    <string name="vipmycar_cancel">Cancel</string>
+    <string name="vipmycar_cat_documents">Documents</string>
+    <string name="vipmycar_cat_policies">Policies</string>
+    <string name="vipmycar_cat_infractions">Fines</string>
+    <string name="vipmycar_cat_receipts">Receipts</string>
+    <string name="vipmycar_cat_invoices">Invoices</string>
+    <string name="vipmycar_cat_tickets">Tickets</string>
+    <string name="vipmycar_add_reminder">New reminder</string>
+    <string name="vipmycar_new_reminder_title">Vehicle reminder</string>
+    <string name="vipmycar_bot_intro">Simulated assistant: tap a suggestion or the microphone</string>
+    <string name="vipmycar_cmd_fuel">Log 40 liters of fuel</string>
+    <string name="vipmycar_cmd_insurance">When does my insurance expire?</string>
+    <string name="vipmycar_cmd_infractions">Show my fines</string>
+    <string name="vipmycar_fuel_title">Fuel</string>
+    <string name="vipmycar_fuel_detail">Added by VIP Bot</string>
+    <string name="vipmycar_reply_fuel">Done. I saved a fuel ticket for %1$s L in your vault.</string>
+    <string name="vipmycar_reply_insurance">Your sample policy expires on March 18, 2027.</string>
+    <string name="vipmycar_reply_infractions">You have 1 sample fine, already paid.</string>
+    <string name="vipmycar_reply_fallback">This demo can log fuel, check your insurance or list your fines.</string>
+    <string name="vipmycar_listening">Listening…</string>
+    <string name="vipmycar_bot_hint">Ask or request something</string>
+    <string name="vipmycar_send">Send</string>
+    <string name="vipmycar_mic">Talk to VIP Bot</string>
 
 </resources>
