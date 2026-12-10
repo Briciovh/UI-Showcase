@@ -14,10 +14,12 @@
     <string name="industry_child_safety">Segurança Infantil</string>
     <string name="industry_neighborhood_access">Acesso de Vizinhança</string>
     <string name="industry_ride_hailing">Mobilidade por app</string>
+    <string name="industry_file_utilities">Utilitários de arquivos</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portão</string>
     <string name="movra_title">Movra</string>
+    <string name="zipra_title">Zipra</string>
     <string name="portal_welcome">Bem-vindo,</string>
     <string name="portal_apt">Apt. 4B · Edifício San Marco</string>
     <string name="portal_status_closed">🔴 Fechado</string>
@@ -200,5 +202,58 @@
     <string name="movra_trips_count">%1$d viagens</string>
     <string name="movra_this_week">Esta semana</string>
     <string name="movra_week_days">S,T,Q,Q,S,S,D</string>
+
+    <!-- Zipra Screen -->
+    <string name="zipra_toggle_theme">Alternar tema claro ou escuro</string>
+    <string name="zipra_tab_files">Arquivos</string>
+    <string name="zipra_tab_archives">ZIPs</string>
+    <string name="zipra_tab_pro">Pro</string>
+    <string name="zipra_internal_storage">Armazenamento interno</string>
+    <string name="zipra_storage_used">%1$s de %2$s em uso</string>
+    <string name="zipra_storage_hint">Compacte pastas grandes para liberar espaço</string>
+    <string name="zipra_filter_images">Imagens</string>
+    <string name="zipra_filter_documents">Documentos</string>
+    <string name="zipra_filter_media">Mídia</string>
+    <string name="zipra_empty_folder">Nada aqui com este filtro</string>
+    <string name="zipra_items_count">%1$d itens</string>
+    <string name="zipra_selected">Selecionados: %1$d</string>
+    <string name="zipra_clear">Limpar</string>
+    <string name="zipra_compress">Compactar</string>
+    <string name="zipra_sheet_title">Novo arquivo ZIP</string>
+    <string name="zipra_archive_name">Nome do arquivo</string>
+    <string name="zipra_destination">Salvar em</string>
+    <string name="zipra_dest_downloads">Downloads</string>
+    <string name="zipra_dest_documents">Documentos</string>
+    <string name="zipra_dest_same">Aqui</string>
+    <string name="zipra_compression_level">Compactação: %1$s</string>
+    <string name="zipra_level_fast">Rápida</string>
+    <string name="zipra_level_normal">Normal</string>
+    <string name="zipra_level_max">Máxima</string>
+    <string name="zipra_password">Proteger com senha</string>
+    <string name="zipra_pro_only">Recurso Pro</string>
+    <string name="zipra_create">Criar ZIP</string>
+    <string name="zipra_compressing">Compactando…</string>
+    <string name="zipra_extracting">Extraindo…</string>
+    <string name="zipra_cancel">Cancelar</string>
+    <string name="zipra_extract">Extrair</string>
+    <string name="zipra_saved_percent">%1$d%% menor</string>
+    <string name="zipra_action_open">Abrir</string>
+    <string name="zipra_action_share">Compartilhar</string>
+    <string name="zipra_snack_created">%1$s criado</string>
+    <string name="zipra_snack_extracted">Extraído em %1$s</string>
+    <string name="zipra_snack_sharing">Compartilhando %1$s…</string>
+    <string name="zipra_snack_pro">Boas-vindas ao Zipra Pro</string>
+    <string name="zipra_snack_restore">Nenhuma compra anterior encontrada</string>
+    <string name="zipra_pro_title">Zipra Pro</string>
+    <string name="zipra_pro_subtitle">Mais recursos e zero anúncios</string>
+    <string name="zipra_benefit_password">ZIPs protegidos com senha</string>
+    <string name="zipra_benefit_large">Arquivos maiores que 4 GB</string>
+    <string name="zipra_benefit_batch">Extração em lote</string>
+    <string name="zipra_benefit_no_ads">Sem anúncios, sempre</string>
+    <string name="zipra_plan_monthly">Mensal</string>
+    <string name="zipra_plan_yearly">Anual</string>
+    <string name="zipra_subscribe">Assinar</string>
+    <string name="zipra_restore">Restaurar compras</string>
+    <string name="zipra_pro_active">Seu plano Pro está ativo</string>
 
 </resources>

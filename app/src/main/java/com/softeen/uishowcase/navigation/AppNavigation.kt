@@ -17,6 +17,7 @@ import com.softeen.uishowcase.ui.vortex.VortexChatScreen
 import com.softeen.uishowcase.ui.sentry.SentryScreen
 import com.softeen.uishowcase.ui.portal.PortalHomeScreen
 import com.softeen.uishowcase.ui.movra.MovraScreen
+import com.softeen.uishowcase.ui.zipra.ZipraScreen
 
 object AppRoutes {
     const val HUB = "hub"
@@ -32,6 +33,7 @@ object AppRoutes {
     const val SENTRY = "sentry"
     const val PORTAL = "portal"
     const val MOVRA = "movra"
+    const val ZIPRA = "zipra"
 }
 
 @Composable
@@ -51,5 +53,6 @@ fun AppNavigation() {
         composable(AppRoutes.SENTRY)     { SentryScreen(navController) }
         composable(AppRoutes.PORTAL)     { PortalHomeScreen(navController) }
         composable(AppRoutes.MOVRA)      { MovraScreen(navController) }
+        composable(AppRoutes.ZIPRA)      { ZipraScreen(navController) }
     }
 }
