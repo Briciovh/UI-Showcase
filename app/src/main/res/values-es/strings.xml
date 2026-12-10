@@ -14,10 +14,12 @@
     <string name="industry_child_safety">Seguridad Infantil</string>
     <string name="industry_neighborhood_access">Acceso Vecinal</string>
     <string name="industry_ride_hailing">Transporte por app</string>
+    <string name="industry_file_utilities">Utilidades de archivos</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portón</string>
     <string name="movra_title">Movra</string>
+    <string name="zipra_title">Zipra</string>
     <string name="portal_welcome">Bienvenido,</string>
     <string name="portal_apt">Apt. 4B · Edificio San Marco</string>
     <string name="portal_status_closed">🔴 Cerrada</string>
@@ -200,5 +202,58 @@
     <string name="movra_trips_count">%1$d viajes</string>
     <string name="movra_this_week">Esta semana</string>
     <string name="movra_week_days">L,M,M,J,V,S,D</string>
+
+    <!-- Zipra Screen -->
+    <string name="zipra_toggle_theme">Cambiar tema claro u oscuro</string>
+    <string name="zipra_tab_files">Archivos</string>
+    <string name="zipra_tab_archives">ZIPs</string>
+    <string name="zipra_tab_pro">Pro</string>
+    <string name="zipra_internal_storage">Almacenamiento interno</string>
+    <string name="zipra_storage_used">%1$s de %2$s en uso</string>
+    <string name="zipra_storage_hint">Comprime carpetas pesadas para liberar espacio</string>
+    <string name="zipra_filter_images">Imágenes</string>
+    <string name="zipra_filter_documents">Documentos</string>
+    <string name="zipra_filter_media">Multimedia</string>
+    <string name="zipra_empty_folder">No hay nada con este filtro</string>
+    <string name="zipra_items_count">%1$d elementos</string>
+    <string name="zipra_selected">Seleccionados: %1$d</string>
+    <string name="zipra_clear">Limpiar</string>
+    <string name="zipra_compress">Comprimir</string>
+    <string name="zipra_sheet_title">Nuevo archivo ZIP</string>
+    <string name="zipra_archive_name">Nombre del archivo</string>
+    <string name="zipra_destination">Guardar en</string>
+    <string name="zipra_dest_downloads">Descargas</string>
+    <string name="zipra_dest_documents">Documentos</string>
+    <string name="zipra_dest_same">Aquí</string>
+    <string name="zipra_compression_level">Compresión: %1$s</string>
+    <string name="zipra_level_fast">Rápida</string>
+    <string name="zipra_level_normal">Normal</string>
+    <string name="zipra_level_max">Máxima</string>
+    <string name="zipra_password">Proteger con contraseña</string>
+    <string name="zipra_pro_only">Función Pro</string>
+    <string name="zipra_create">Crear ZIP</string>
+    <string name="zipra_compressing">Comprimiendo…</string>
+    <string name="zipra_extracting">Descomprimiendo…</string>
+    <string name="zipra_cancel">Cancelar</string>
+    <string name="zipra_extract">Descomprimir</string>
+    <string name="zipra_saved_percent">%1$d%% más ligero</string>
+    <string name="zipra_action_open">Abrir</string>
+    <string name="zipra_action_share">Compartir</string>
+    <string name="zipra_snack_created">Se creó %1$s</string>
+    <string name="zipra_snack_extracted">Descomprimido en %1$s</string>
+    <string name="zipra_snack_sharing">Compartiendo %1$s…</string>
+    <string name="zipra_snack_pro">Te damos la bienvenida a Zipra Pro</string>
+    <string name="zipra_snack_restore">No se encontraron compras anteriores</string>
+    <string name="zipra_pro_title">Zipra Pro</string>
+    <string name="zipra_pro_subtitle">Más funciones y cero anuncios</string>
+    <string name="zipra_benefit_password">ZIP protegidos con contraseña</string>
+    <string name="zipra_benefit_large">Archivos de más de 4 GB</string>
+    <string name="zipra_benefit_batch">Descompresión por lotes</string>
+    <string name="zipra_benefit_no_ads">Sin anuncios, siempre</string>
+    <string name="zipra_plan_monthly">Mensual</string>
+    <string name="zipra_plan_yearly">Anual</string>
+    <string name="zipra_subscribe">Suscribirme</string>
+    <string name="zipra_restore">Restaurar compras</string>
+    <string name="zipra_pro_active">Tu plan Pro está activo</string>
 
 </resources>

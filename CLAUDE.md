@@ -32,7 +32,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Android app using **Jetpack Compose** + Material3. Single module (`:app`). Package: `com.softeen.uishowcase`. **Target SDK:** 35, **min SDK:** 24. Dependencies live in `gradle/libs.versions.toml` (Navigation Compose, Coil, AppCompat for per-app locales).
 
 - `MainActivity.kt` — entry point; `enableEdgeToEdge()` + `UIShowcaseTheme { AppNavigation() }`
-- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (13 routes for 11 screens: Vortex has a list and a chat route)
+- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (14 routes for 12 screens: Vortex has a list and a chat route)
 - `ui/theme/` — `Theme.kt` (root `UIShowcaseTheme`, used only by the Hub), `Color.kt` (one accent token per showcase), `Type.kt`
 - `ui/hub/HubScreen.kt` — launcher: a `cards` list (title, industry, accent, icon, route) rendered as `ShowcaseCard`s, plus a `LanguageSelector` (EN/ES/PT) using `AppCompatDelegate.setApplicationLocales`
 - `ui/<screen>/` — each showcase is **fully self-contained**: its own private color palette, private `MaterialTheme` wrapper, hardcoded fake data, and all composables in one file
@@ -55,6 +55,7 @@ The **package / file / route / string-key names are legacy** (they predate the r
 | `ui/sentry/` | `sentry` | `SentryScreen` | Sentry / Vigía / Sentinela | Child safety | Light | `VigiaBlue` `0xFF1565C0` |
 | `ui/portal/` | `portal` | `PortalHomeScreen` | Portal / Portón / Portão | Neighborhood access | Light | `PortonBlue` `0xFF1A5276` |
 | `ui/movra/` | `movra` | `MovraScreen` | Movra | Ride hailing (Canvas night map, rider/driver modes) | Dark | `MovraAccent` `0xFFA6D80F` (in-screen lime `0xFFC6F432`) |
+| `ui/zipra/` | `zipra` | `ZipraScreen` | Zipra | File utilities (ZIP compress/extract, Pro paywall) | Light + Dark toggle | `ZipraAccent` `0xFF00875A` |
 
 ¹ The `drape_title` string is currently lowercase `drape` in all locales.
 
