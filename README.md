@@ -85,6 +85,11 @@ A polished collection of distinct UI design systems implemented in Jetpack Compo
 - **Accent**: Lavender (`#7E6BC4`)
 - **Vibe**: Soft and supportive. Mood check-in, breathing exercise, moderated rooms with report and block, a searchable resource directory and an always-visible help button. All helplines and profiles are sample data.
 
+### 🚗 VIP My Car 2.0 (Light Mode, concept demo)
+*Focus: Vehicle Management*
+- **Accent**: Electric blue (`#0A7CF5`), grey title pills and traffic-light alerts
+- **Vibe**: A step forward from the existing product. 2x4 module menu with live badges, assistant bar in the main menu, alerts grouped by urgency, mileage and pre-trip checklist, expenses, parking map and manual entry. The text and voice assistant is simulated, no real AI or speech recognition, all data is sample data.
+
 > Brand names for some showcases are localized (e.g. Chispa is Spark in English and Faísca in Portuguese). The code keeps the original names for packages and routes.
 
 ---
@@ -123,7 +128,7 @@ git clone https://github.com/your-username/UIShowcase.git
 ## 🏗 Project Structure
 
 - `ui/hub/`: The gateway screen for all showcases.
-- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`, `ui/calma/`: Individual showcase implementations (self-contained logic & theme).
+- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`, `ui/calma/`, `ui/vipmycar/`: Individual showcase implementations (self-contained logic & theme).
 - `navigation/`: Centralized routing logic.
 - `ui/theme/`: Global typography and shared color tokens (one accent per showcase).
 - `res/values*/`: Strings in English (default), Spanish (`values-es`) and Portuguese (`values-pt`).

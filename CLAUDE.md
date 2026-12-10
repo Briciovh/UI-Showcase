@@ -32,7 +32,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Android app using **Jetpack Compose** + Material3. Single module (`:app`). Package: `com.softeen.uishowcase`. **Target SDK:** 35, **min SDK:** 24. Dependencies live in `gradle/libs.versions.toml` (Navigation Compose, Coil, AppCompat for per-app locales).
 
 - `MainActivity.kt` — entry point; `enableEdgeToEdge()` + `UIShowcaseTheme { AppNavigation() }`
-- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (15 routes for 13 screens: Vortex has a list and a chat route)
+- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (16 routes for 14 screens: Vortex has a list and a chat route)
 - `ui/theme/` — `Theme.kt` (root `UIShowcaseTheme`, used only by the Hub), `Color.kt` (one accent token per showcase), `Type.kt`
 - `ui/hub/HubScreen.kt` — launcher: a `cards` list (title, industry, accent, icon, route) rendered as `ShowcaseCard`s, plus a `LanguageSelector` (EN/ES/PT) using `AppCompatDelegate.setApplicationLocales`
 - `ui/<screen>/` — each showcase is **fully self-contained**: its own private color palette, private `MaterialTheme` wrapper, hardcoded fake data, and all composables in one file
@@ -57,10 +57,11 @@ The **package / file / route / string-key names are legacy** (they predate the r
 | `ui/movra/` | `movra` | `MovraScreen` | Movra | Ride hailing (Canvas night map, rider/driver modes) | Dark | `MovraAccent` `0xFFA6D80F` (in-screen lime `0xFFC6F432`) |
 | `ui/zipra/` | `zipra` | `ZipraScreen` | Zipra | File utilities (ZIP compress/extract, Pro paywall) | Light + Dark toggle | `ZipraAccent` `0xFF00875A` |
 | `ui/calma/` | `calma` | `CalmaScreen` | CALMA² | Emotional wellbeing (mood check-in, moderated rooms, crisis help) | Light | `CalmaAccent` `0xFF7E6BC4` |
+| `ui/vipmycar/` | `vipmycar` | `VipMyCarScreen` | VIP My Car 2.0² | Vehicle management concept demo (2x4 module menu, alerts by urgency, services, expenses, parking, simulated text/voice assistant). Keeps visual continuity with the client's published app | Light | `VipMyCarAccent` `0xFF0A7CF5` |
 
 ¹ The `drape_title` string is currently lowercase `drape` in all locales.
 
-² Name defined by the project brief, kept as is (see guideline 1).
+² Name defined by the project brief, kept as is (see guideline 1). Identifiers drop spaces and version numbers (`vipmycar`).
 
 Private theme wrappers inside screens are named inconsistently (`TastiqueTheme`, `MediCareTheme`, `DrapeTheme`, `NexoTheme`, `PericiaTema`, `CerkaTema`, `ChispaTema`, `VortexTema`, `VigiaTema`, `PortonTema`, `MovraTheme`); new screens use `XxxTheme`.
 

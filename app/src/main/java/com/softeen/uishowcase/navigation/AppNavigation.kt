@@ -19,6 +19,7 @@ import com.softeen.uishowcase.ui.portal.PortalHomeScreen
 import com.softeen.uishowcase.ui.movra.MovraScreen
 import com.softeen.uishowcase.ui.zipra.ZipraScreen
 import com.softeen.uishowcase.ui.calma.CalmaScreen
+import com.softeen.uishowcase.ui.vipmycar.VipMyCarScreen
 
 object AppRoutes {
     const val HUB = "hub"
@@ -36,6 +37,7 @@ object AppRoutes {
     const val MOVRA = "movra"
     const val ZIPRA = "zipra"
     const val CALMA = "calma"
+    const val VIPMYCAR = "vipmycar"
 }
 
 @Composable
@@ -57,5 +59,6 @@ fun AppNavigation() {
         composable(AppRoutes.MOVRA)      { MovraScreen(navController) }
         composable(AppRoutes.ZIPRA)      { ZipraScreen(navController) }
         composable(AppRoutes.CALMA)      { CalmaScreen(navController) }
+        composable(AppRoutes.VIPMYCAR)   { VipMyCarScreen(navController) }
     }
 }
