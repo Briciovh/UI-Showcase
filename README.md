@@ -87,8 +87,8 @@ A polished collection of distinct UI design systems implemented in Jetpack Compo
 
 ### 🚗 VIP My Car 2.0 (Light Mode, concept demo)
 *Focus: Vehicle Management*
-- **Accent**: Wine (`#7A1F3D`) with champagne gold
-- **Vibe**: Premium garage dashboard. Document vault with six categories, reminders with date picker, manual entry and a simulated text and voice assistant that logs fuel tickets. No real AI or speech recognition, all data is sample data.
+- **Accent**: Electric blue (`#0A7CF5`), grey title pills and traffic-light alerts
+- **Vibe**: A step forward from the existing product. 2x4 module menu with live badges, assistant bar in the main menu, alerts grouped by urgency, mileage and pre-trip checklist, expenses, parking map and manual entry. The text and voice assistant is simulated, no real AI or speech recognition, all data is sample data.
 
 > Brand names for some showcases are localized (e.g. Chispa is Spark in English and Faísca in Portuguese). The code keeps the original names for packages and routes.
 

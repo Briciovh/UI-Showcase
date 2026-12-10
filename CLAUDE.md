@@ -57,7 +57,7 @@ The **package / file / route / string-key names are legacy** (they predate the r
 | `ui/movra/` | `movra` | `MovraScreen` | Movra | Ride hailing (Canvas night map, rider/driver modes) | Dark | `MovraAccent` `0xFFA6D80F` (in-screen lime `0xFFC6F432`) |
 | `ui/zipra/` | `zipra` | `ZipraScreen` | Zipra | File utilities (ZIP compress/extract, Pro paywall) | Light + Dark toggle | `ZipraAccent` `0xFF00875A` |
 | `ui/calma/` | `calma` | `CalmaScreen` | CALMA² | Emotional wellbeing (mood check-in, moderated rooms, crisis help) | Light | `CalmaAccent` `0xFF7E6BC4` |
-| `ui/vipmycar/` | `vipmycar` | `VipMyCarScreen` | VIP My Car 2.0² | Vehicle management (document vault, reminders, simulated text/voice assistant), labelled as concept demo | Light | `VipMyCarAccent` `0xFF7A1F3D` |
+| `ui/vipmycar/` | `vipmycar` | `VipMyCarScreen` | VIP My Car 2.0² | Vehicle management concept demo (2x4 module menu, alerts by urgency, services, expenses, parking, simulated text/voice assistant). Keeps visual continuity with the client's published app | Light | `VipMyCarAccent` `0xFF0A7CF5` |
 
 ¹ The `drape_title` string is currently lowercase `drape` in all locales.
 
