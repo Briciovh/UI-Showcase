@@ -15,11 +15,13 @@
     <string name="industry_neighborhood_access">Acceso Vecinal</string>
     <string name="industry_ride_hailing">Transporte por app</string>
     <string name="industry_file_utilities">Utilidades de archivos</string>
+    <string name="industry_wellbeing">Bienestar emocional</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portón</string>
     <string name="movra_title">Movra</string>
     <string name="zipra_title">Zipra</string>
+    <string name="calma_title">CALMA</string>
     <string name="portal_welcome">Bienvenido,</string>
     <string name="portal_apt">Apt. 4B · Edificio San Marco</string>
     <string name="portal_status_closed">🔴 Cerrada</string>
@@ -255,5 +257,52 @@
     <string name="zipra_subscribe">Suscribirme</string>
     <string name="zipra_restore">Restaurar compras</string>
     <string name="zipra_pro_active">Tu plan Pro está activo</string>
+
+    <!-- CALMA Screen -->
+    <string name="calma_tab_today">Hoy</string>
+    <string name="calma_tab_rooms">Salas</string>
+    <string name="calma_tab_resources">Recursos</string>
+    <string name="calma_help_short">Necesito ayuda</string>
+    <string name="calma_find_room">Buscar una sala</string>
+    <string name="calma_checkin_title">¿Cómo te sientes hoy?</string>
+    <string name="calma_checkin_save">Guardar mi registro</string>
+    <string name="calma_checkin_saved">Guardado. Gracias por darte un momento</string>
+    <string name="calma_mood_very_low">Muy mal</string>
+    <string name="calma_mood_low">Mal</string>
+    <string name="calma_mood_neutral">Regular</string>
+    <string name="calma_mood_good">Bien</string>
+    <string name="calma_mood_very_good">Muy bien</string>
+    <string name="calma_feeling_tired">Con cansancio</string>
+    <string name="calma_feeling_anxious">Con ansiedad</string>
+    <string name="calma_feeling_lonely">Con soledad</string>
+    <string name="calma_feeling_hopeful">Con esperanza</string>
+    <string name="calma_breathe_title">Respira un momento</string>
+    <string name="calma_breathe_hint">Inhala cuando el círculo crezca y exhala cuando se reduzca</string>
+    <string name="calma_breathe_start">Comenzar</string>
+    <string name="calma_breathe_stop">Detener</string>
+    <string name="calma_week_title">Tu semana</string>
+    <string name="calma_week_caption">Últimos 7 días (datos de ejemplo)</string>
+    <string name="calma_alias_title">Participar con alias</string>
+    <string name="calma_alias_hint">Tu nombre real se mantiene privado</string>
+    <string name="calma_moderated">Moderada</string>
+    <string name="calma_people">%1$d de %2$d personas</string>
+    <string name="calma_join">Entrar</string>
+    <string name="calma_room_rules">%1$s modera esta sala. Habla con respeto y no compartas datos personales.</string>
+    <string name="calma_you">Tú</string>
+    <string name="calma_message_hint">Escribe un mensaje</string>
+    <string name="calma_send">Enviar</string>
+    <string name="calma_message_options">Opciones del mensaje</string>
+    <string name="calma_report">Reportar mensaje</string>
+    <string name="calma_block">Bloquear persona</string>
+    <string name="calma_snack_reported">Reporte enviado a moderación</string>
+    <string name="calma_snack_blocked">Ya no verás mensajes de esta persona</string>
+    <string name="calma_kind_lines">Líneas</string>
+    <string name="calma_kind_centers">Centros</string>
+    <string name="calma_kind_professionals">Profesionales</string>
+    <string name="calma_no_results">Sin resultados</string>
+    <string name="calma_help_title">No estás solo</string>
+    <string name="calma_help_emergency">Si estás en peligro inmediato, llama ahora al número de emergencias de tu localidad.</string>
+    <string name="calma_help_demo_notice">Esto es una demostración. Los siguientes servicios son ejemplos, no líneas reales.</string>
+    <string name="calma_close">Cerrar</string>
 
 </resources>

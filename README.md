@@ -80,6 +80,11 @@ A polished collection of distinct UI design systems implemented in Jetpack Compo
 - **Accent**: Emerald (`#00875A`)
 - **Vibe**: Clean and practical. A file explorer with multi-select, a bottom sheet to create a ZIP (destination, compression level, password), animated progress, an archive list and a simulated Pro paywall.
 
+### 💜 CALMA (Light Mode)
+*Focus: Emotional Wellbeing*
+- **Accent**: Lavender (`#7E6BC4`)
+- **Vibe**: Soft and supportive. Mood check-in, breathing exercise, moderated rooms with report and block, a searchable resource directory and an always-visible help button. All helplines and profiles are sample data.
+
 > Brand names for some showcases are localized (e.g. Chispa is Spark in English and Faísca in Portuguese). The code keeps the original names for packages and routes.
 
 ---
@@ -118,7 +123,7 @@ git clone https://github.com/your-username/UIShowcase.git
 ## 🏗 Project Structure
 
 - `ui/hub/`: The gateway screen for all showcases.
-- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`: Individual showcase implementations (self-contained logic & theme).
+- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`, `ui/calma/`: Individual showcase implementations (self-contained logic & theme).
 - `navigation/`: Centralized routing logic.
 - `ui/theme/`: Global typography and shared color tokens (one accent per showcase).
 - `res/values*/`: Strings in English (default), Spanish (`values-es`) and Portuguese (`values-pt`).

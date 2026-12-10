@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Build
+import androidx.compose.material.icons.filled.Face
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LocationOn
@@ -61,6 +62,7 @@ import com.softeen.uishowcase.ui.theme.VigiaBlue
 import com.softeen.uishowcase.ui.theme.PortonBlue
 import com.softeen.uishowcase.ui.theme.MovraAccent
 import com.softeen.uishowcase.ui.theme.ZipraAccent
+import com.softeen.uishowcase.ui.theme.CalmaAccent
 
 @Composable
 fun HubScreen(navController: NavController) {
@@ -77,6 +79,7 @@ fun HubScreen(navController: NavController) {
         Triple(stringResource(R.string.portal_title),   stringResource(R.string.industry_neighborhood_access),PortonBlue    to (Icons.Default.Lock               to AppRoutes.PORTAL)),
         Triple(stringResource(R.string.movra_title),    stringResource(R.string.industry_ride_hailing),       MovraAccent   to (Icons.Default.Place              to AppRoutes.MOVRA)),
         Triple(stringResource(R.string.zipra_title),    stringResource(R.string.industry_file_utilities),     ZipraAccent   to (Icons.Default.Share              to AppRoutes.ZIPRA)),
+        Triple(stringResource(R.string.calma_title),    stringResource(R.string.industry_wellbeing),          CalmaAccent   to (Icons.Default.Face               to AppRoutes.CALMA)),
     )
     Scaffold { innerPadding ->
         LazyColumn(
