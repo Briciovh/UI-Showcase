@@ -18,6 +18,7 @@
     <string name="industry_wellbeing">Bem-estar emocional</string>
     <string name="industry_vehicle">Gestão veicular</string>
     <string name="industry_digital_wellbeing">Bem-estar digital</string>
+    <string name="industry_peer_support">Grupos de apoio</string>
 
     <!-- Portal Screen -->
     <string name="portal_title">Portão</string>
@@ -437,4 +438,74 @@
     <string name="kivo_paused_snack">%1$s: em pausa até amanhã</string>
     <string name="kivo_demo_note">Demonstração com dados de exemplo. Não mede nem bloqueia apps reais.</string>
 
+
+    <!-- Aluma -->
+    <string name="aluma_title">Aluma</string>
+    <string name="aluma_tab_circles">Círculos</string>
+    <string name="aluma_tab_chats">Conversas</string>
+    <string name="aluma_tab_learn">Informações</string>
+    <string name="aluma_tab_profile">Perfil</string>
+    <string name="aluma_help_short">Preciso de ajuda</string>
+    <string name="aluma_you">Você</string>
+    <string name="aluma_circles_title">Escolha um círculo. Você não precisa passar por isso a sós</string>
+    <string name="aluma_members">%1$d integrantes · %2$s</string>
+    <string name="aluma_next_meeting">Próximo encontro: %1$s (exemplo)</string>
+    <string name="aluma_join">Entrar</string>
+    <string name="aluma_open_chat">Abrir conversa</string>
+    <string name="aluma_leave">Sair do grupo</string>
+    <string name="aluma_rules_title">Regras de %1$s</string>
+    <string name="aluma_rule_respect">• Ouça e responda sem julgar</string>
+    <string name="aluma_rule_privacy">• Não compartilhe dados pessoais, seus nem de ninguém</string>
+    <string name="aluma_rule_not_therapy">• O grupo apoia, não substitui o atendimento profissional</string>
+    <string name="aluma_rules_agree">Aceito as regras</string>
+    <string name="aluma_cancel">Cancelar</string>
+    <string name="aluma_no_groups">Entre em um círculo para começar a conversar</string>
+    <string name="aluma_moderated_by">Moderação de %1$s (exemplo)</string>
+    <string name="aluma_typing">Alguém está digitando…</string>
+    <string name="aluma_auto_reply">Obrigado por contar. Estamos lendo você.</string>
+    <string name="aluma_message_hint">Escreva uma mensagem</string>
+    <string name="aluma_send">Enviar</string>
+    <string name="aluma_moderation">Opções de moderação</string>
+    <string name="aluma_distress_title">Antes de enviar</string>
+    <string name="aluma_distress_body">Parece um momento muito difícil. Você pode ver como receber apoio agora e sua mensagem fica aqui.</string>
+    <string name="aluma_data_title">Isso parece um dado pessoal</string>
+    <string name="aluma_data_body">Para sua proteção, telefones e dados parecidos não são compartilhados nos círculos.</string>
+    <string name="aluma_see_help">Ver ajuda</string>
+    <string name="aluma_edit_message">Editar mensagem</string>
+    <string name="aluma_send_anyway">Enviar mesmo assim</string>
+    <string name="aluma_report_title">Denunciar %1$s</string>
+    <string name="aluma_reason_disrespect">Mensagem desrespeitosa</string>
+    <string name="aluma_reason_data">Compartilha dados pessoais</string>
+    <string name="aluma_reason_risk">Alguém pode estar em risco</string>
+    <string name="aluma_reason_spam">Publicidade ou spam</string>
+    <string name="aluma_send_report">Enviar denúncia</string>
+    <string name="aluma_report_sent">Denúncia enviada à moderação (simulado)</string>
+    <string name="aluma_block">Bloquear pessoa</string>
+    <string name="aluma_block_title">Bloquear %1$s?</string>
+    <string name="aluma_block_body">Você deixará de ver as mensagens. Dá para desfazer no perfil.</string>
+    <string name="aluma_blocked_done">Pessoa bloqueada</string>
+    <string name="aluma_blocked_person">Bloqueado: %1$s</string>
+    <string name="aluma_unblock">Desbloquear</string>
+    <string name="aluma_info_when_title">Quando buscar ajuda profissional</string>
+    <string name="aluma_info_when_body">Se a tristeza ou a falta de energia durarem semanas ou atrapalharem o dia a dia, procure um profissional de saúde mental. Pedir ajuda cedo faz diferença.</string>
+    <string name="aluma_info_support_title">Como apoiar alguém</string>
+    <string name="aluma_info_support_body">Escute sem pressa de resolver, pergunte do que a pessoa precisa e ofereça ir junto buscar ajuda.</string>
+    <string name="aluma_info_signs_title">Sinais que merecem atenção</string>
+    <string name="aluma_info_signs_body">Isolar-se, perder o interesse pelo que gostava ou grandes mudanças no sono. Se notar, pergunte como está e sugira apoio.</string>
+    <string name="aluma_info_moderation_title">Como funciona a moderação</string>
+    <string name="aluma_info_moderation_body">Cada círculo tem regras, você pode denunciar ou bloquear e algumas mensagens são verificadas antes do envio. Esta demo simula isso.</string>
+    <string name="aluma_alias">Seu apelido</string>
+    <string name="aluma_alias_hint">Seu nome real não aparece</string>
+    <string name="aluma_topic_mood">Desânimo</string>
+    <string name="aluma_topic_grief">Luto</string>
+    <string name="aluma_topic_loneliness">Solidão</string>
+    <string name="aluma_topic_family">Família</string>
+    <string name="aluma_my_groups">Meus círculos: %1$d</string>
+    <string name="aluma_hide_activity">Ocultar minha atividade</string>
+    <string name="aluma_allow_messages">Permitir mensagens diretas</string>
+    <string name="aluma_help_title">Você não está sozinho</string>
+    <string name="aluma_help_emergency">Se você estiver em perigo imediato, ligue agora para o número de emergência local.</string>
+    <string name="aluma_help_trusted">Você também pode procurar alguém de confiança e dizer que precisa de companhia.</string>
+    <string name="aluma_help_demo">Esta é uma demonstração: não está ligada a nenhuma linha de ajuda real.</string>
+    <string name="aluma_close">Fechar</string>
 </resources>

@@ -32,7 +32,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Android app using **Jetpack Compose** + Material3. Single module (`:app`). Package: `com.softeen.uishowcase`. **Target SDK:** 35, **min SDK:** 24. Dependencies live in `gradle/libs.versions.toml` (Navigation Compose, Coil, AppCompat for per-app locales).
 
 - `MainActivity.kt` — entry point; `enableEdgeToEdge()` + `UIShowcaseTheme { AppNavigation() }`
-- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (17 routes for 15 screens: Vortex has a list and a chat route)
+- `navigation/AppNavigation.kt` — `NavHost` starting at `AppRoutes.HUB`; one `composable(...)` per route (18 routes for 16 screens: Vortex has a list and a chat route)
 - `ui/theme/` — `Theme.kt` (root `UIShowcaseTheme`, used only by the Hub), `Color.kt` (one accent token per showcase), `Type.kt`
 - `ui/hub/HubScreen.kt` — launcher: a `cards` list (title, industry, accent, icon, route) rendered as `ShowcaseCard`s, plus a `LanguageSelector` (EN/ES/PT) using `AppCompatDelegate.setApplicationLocales`
 - `ui/<screen>/` — each showcase is **fully self-contained**: its own private color palette, private `MaterialTheme` wrapper, hardcoded fake data, and all composables in one file
@@ -59,6 +59,7 @@ The **package / file / route / string-key names are legacy** (they predate the r
 | `ui/calma/` | `calma` | `CalmaScreen` | CALMA² | Emotional wellbeing (mood check-in, moderated rooms, crisis help) | Light | `CalmaAccent` `0xFF7E6BC4` |
 | `ui/vipmycar/` | `vipmycar` | `VipMyCarScreen` | VIP My Car 2.0² | Vehicle management concept demo (2x4 module menu, alerts by urgency, services, expenses, parking, simulated text/voice assistant). Keeps visual continuity with the client's published app | Light | `VipMyCarAccent` `0xFF0A7CF5` |
 | `ui/kivo/` | `kivo` | `KivoScreen` | Kivo | Digital wellbeing (usage rings, draggable daily-limit dial, weekly chart, limit alert, rest hours with TimePicker) | Light | `KivoAccent` `0xFFC4572E` |
+| `ui/aluma/` | `aluma` | `AlumaScreen` | Aluma | Peer support groups (circle map, profiles, simulated group chat, moderation modals, info articles, help button) | Dark | `AlumaAccent` `0xFF2F7A62` |
 
 ¹ The `drape_title` string is currently lowercase `drape` in all locales.
 

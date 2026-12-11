@@ -18,6 +18,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.Face
 import androidx.compose.material.icons.filled.Favorite
@@ -67,6 +68,7 @@ import com.softeen.uishowcase.ui.theme.ZipraAccent
 import com.softeen.uishowcase.ui.theme.CalmaAccent
 import com.softeen.uishowcase.ui.theme.VipMyCarAccent
 import com.softeen.uishowcase.ui.theme.KivoAccent
+import com.softeen.uishowcase.ui.theme.AlumaAccent
 
 @Composable
 fun HubScreen(navController: NavController) {
@@ -86,6 +88,7 @@ fun HubScreen(navController: NavController) {
         Triple(stringResource(R.string.calma_title),    stringResource(R.string.industry_wellbeing),          CalmaAccent   to (Icons.Default.Face               to AppRoutes.CALMA)),
         Triple(stringResource(R.string.vipmycar_title), stringResource(R.string.industry_vehicle),            VipMyCarAccent to (Icons.Default.Settings         to AppRoutes.VIPMYCAR)),
         Triple(stringResource(R.string.kivo_title),     stringResource(R.string.industry_digital_wellbeing),  KivoAccent    to (Icons.Default.Notifications      to AppRoutes.KIVO)),
+        Triple(stringResource(R.string.aluma_title),    stringResource(R.string.industry_peer_support),       AlumaAccent   to (Icons.Default.AccountCircle      to AppRoutes.ALUMA)),
     )
     Scaffold { innerPadding ->
         LazyColumn(

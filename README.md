@@ -95,6 +95,11 @@ A polished collection of distinct UI design systems implemented in Jetpack Compo
 - **Accent**: Terracotta (`#C4572E`) on warm sand, with olive
 - **Vibe**: Warm and calm. Concentric usage rings per social category, a circular dial to drag the daily limit, a weekly chart, early warning and limit-reached dialog, and rest hours with the Material 3 time picker. Usage is simulated: it does not measure or block real apps.
 
+### 🤝 Aluma (Dark Mode)
+*Focus: Peer Support Groups*
+- **Accent**: Forest green (`#2F7A62`) with peach and mint on a night background
+- **Vibe**: Warm and communal. A map of circles to join, community rules, group chat with simulated replies, report and block dialogs, a gentle check before posting distress phrases or personal numbers, info articles and a profile with alias. All data is sample data and no real helpline is connected.
+
 > Brand names for some showcases are localized (e.g. Chispa is Spark in English and Faísca in Portuguese). The code keeps the original names for packages and routes.
 
 ---
@@ -133,7 +138,7 @@ git clone https://github.com/your-username/UIShowcase.git
 ## 🏗 Project Structure
 
 - `ui/hub/`: The gateway screen for all showcases.
-- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`, `ui/calma/`, `ui/vipmycar/`, `ui/kivo/`: Individual showcase implementations (self-contained logic & theme).
+- `ui/tastique/`, `ui/medicare/`, `ui/drape/`, `ui/nexus/`, `ui/expert/`, `ui/near/`, `ui/spark/`, `ui/vortex/`, `ui/sentry/`, `ui/portal/`, `ui/movra/`, `ui/zipra/`, `ui/calma/`, `ui/vipmycar/`, `ui/kivo/`, `ui/aluma/`: Individual showcase implementations (self-contained logic & theme).
 - `navigation/`: Centralized routing logic.
 - `ui/theme/`: Global typography and shared color tokens (one accent per showcase).
 - `res/values*/`: Strings in English (default), Spanish (`values-es`) and Portuguese (`values-pt`).
