@@ -76,20 +76,14 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 }
 
-fun gitCommitCount(): Int = try {
-    ProcessBuilder("git", "rev-list", "--count", "HEAD")
-        .directory(rootDir)
-        .redirectErrorStream(true)
-        .start()
-        .inputStream.bufferedReader().readText().trim()
-        .toIntOrNull() ?: 1
-} catch (_: Exception) { 1 }
+fun gitOutput(vararg args: String): String = try {
+    providers.exec {
+        commandLine("git", *args)
+        workingDir = rootDir
+        isIgnoreExitValue = true
+    }.standardOutput.asText.get().trim()
+} catch (_: Exception) { "" }
 
-fun gitVersionName(): String = try {
-    ProcessBuilder("git", "describe", "--tags", "--always")
-        .directory(rootDir)
-        .redirectErrorStream(true)
-        .start()
-        .inputStream.bufferedReader().readText().trim()
-        .ifEmpty { "1.0.0" }
-} catch (_: Exception) { "1.0.0" }
+fun gitCommitCount(): Int = gitOutput("rev-list", "--count", "HEAD").toIntOrNull() ?: 1
+
+fun gitVersionName(): String = gitOutput("describe", "--tags", "--always").ifEmpty { "1.0.0" }
